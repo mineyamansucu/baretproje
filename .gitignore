@@ -1,0 +1,12 @@
+# Python sanal ortamı (~1.08 GB - GitHub'a yüklenmez, requirements.txt ile yeniden kurulur)
+.venv/
+__pycache__/
+*.pyc
+
+# Başlangıç ağırlık dosyası (Ultralytics ilk çalıştırmada otomatik indirir)
+yolo11n.pt
+
+# İlk küçük deneme çıktıları (repoyu temiz tutmak için)
+runs/detect/train/
+runs/detect/train-2/
+runs/detect/predict/
